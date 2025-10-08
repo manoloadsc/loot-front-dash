@@ -1,0 +1,167 @@
+{
+  "home": {
+    "welcomeMzAccelerator": "Welcome to Loot",
+    "phraseWelcome": "We are thrilled to have you here, with Loot you will have a complete tool to analyze Amazon products and understand which are the best products to sell.",
+    "needSuport": "Need support?",
+    "nextPass": "The next step to building a solid business on Amazon and earning more every month",
+    "pressButton": "Click the button below and submit your application. If approved, one of our consultants will contact you.",
+    "buildAplication": "Submit application",
+    "init": "Home"
+  },
+  "login": {
+    "errors": {
+      "emailOrPassword": "Incorrect email or password",
+      "userNotSignup": "User not registered!"
+    },
+    "signin": "Sign in",
+    "enterYourCredentials": "Enter your credentials to continue",
+    "email": "Email",
+    "enterYourEmail": "Enter your email",
+    "password": "Password",
+    "enterYourPassword": "Enter your password",
+    "enterNow": "Sign in now",
+    "forgotPassword": "Forgot your password?",
+    "NotAccount": "Don't have an account?",
+    "createAccountNow": "Create an account now"
+  },
+  "signup": {
+    "errors": {
+      "errorSignup": "Error registering!",
+      "emailAlready": "Email already registered",
+      "fullName": "Full name is required for registration!"
+    },
+    "enterYourCredentials": "Enter your credentials to create your account",
+    "registerNow": "Register now",
+    "name": "Full name",
+    "enterYourName": "Enter your full name",
+    "enterYourPhone": "Enter your phone",
+    "register": "Register now",
+    "agreeTerms": "By creating an account, you agree to the",
+    "termsPrivacy": "Terms of use and privacy policy",
+    "haveAccount": "Already have an account?",
+    "loginNow": "Log in now"
+  },
+  "myProfile": {
+    "myProfile": "My Profile",
+    "updateProfileAndInformation": "Change and update your profile information",
+    "photoProfile": "Profile photo",
+    "maxMbPhoto": "JPEG and PNG under 15MB",
+    "updatePhoto": "Change photo",
+    "delete": "Delete",
+    "fullName": "Full name",
+    "updateNameCase": "Change your name if necessary",
+    "lastName": "Last name",
+    "updateName": "Change name",
+    "notAlterEmail": "Email cannot be changed, contact support if needed",
+    "updatePasswordCase": "Change your password if needed",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm your new password",
+    "updatePassword": "Change password"
+  },
+  "plansProfile": {
+    "availablePlans": "Available Plans",
+    "plansWeOffer": "These are the plans we offer! Choose the best one for you.",
+    "loadingPlans": "Loading user and plan information..."
+  },
+  "plansUpdate": {
+    "planMensal": "Monthly Plan",
+    "saveMonth": "Save R$100 per month",
+    "month": "MONTH",
+    "productAmazonBr": "Extension for product analysis on Amazon BR",
+    "ai-assistant": "AI Assistant (Mini Jeff Bezos)",
+    "viewDataAll": "View data from all Amazon products",
+    "monthlySales": "Monthly sales estimate and ranking",
+    "viewHistoric": "View product price history and offers",
+    "fifteenAlerts": "Create 15 product alerts per month",
+    "calculatorComplete": "Complete pricing calculator",
+    "quarterlyPlan": "Quarterly Plan",
+    "saveMonth2": "Save R$486 per semester",
+    "months": "MONTHS",
+    "twentyAlerts": "Create 20 product alerts per month",
+    "groupNetworking": "Networking group",
+    "miniCourse": "Amazon Sales Mini Course",
+    "anualPlan": "Annual Plan",
+    "saveMonth3": "Save R$890 per year",
+    "twentyFiveAlerts": "Create 25 product alerts per month",
+    "callSpecialist": "Individual call with specialist",
+    "recomended": "Recommended",
+    "currentPlan": "Current Plan",
+    "purchasedNow": "Purchase now",
+    "exclusiveOffer": "Exclusive launch offer",
+    "purchasedBenef": "You already have these benefits!",
+    "oldPrice": "R$297,00",
+    "price": "R$197",
+    "oldPrice2": "R$1.497,00",
+    "price2": "R$187",
+    "oldPrice3": "R$2.997,00",
+    "price3": "R$179"
+  },
+  "layoutProvide": {
+    "myPlans": "My Plans",
+    "logout": "Logout",
+    "alerts": "Alert",
+    "noFoundNotification": "No notifications found...",
+    "moreInfo": "Loading more information..."
+  },
+  "sideBar": {
+    "productAnalist": "Product Analyzer",
+    "productMine": "Product Miner",
+    "shortly": "Coming soon",
+    "favoriteProduct": "Favorite Products",
+    "help": "Help"
+  },
+  "help": {
+    "needHelp": "If you need help, don't hesitate to contact our team",
+    "talkingWhats": "Chat on WhatsApp",
+    "pressButton": "Click the button below and contact us via WhatsApp, our team will be ready to assist you",
+    "talkingNow": "Chat Now",
+    "sendEmail": "Send an email",
+    "pressButtonEmail": "Click the button below and contact us via email, our team will be ready to assist you",
+    "sendNow": "Send now"
+  },
+  "forgoPassword": {
+    "forgoPassword": "Forgot your password?",
+    "forgotMessage": "You will receive an email with instructions to reset your password",
+    "willReceive": "You will receive an email with instructions to reset your password",
+    "resetPassword": "Reset password",
+    "verificationCode": "Enter the verification code we sent to your email",
+    "codeVerification": "Verification code",
+    "verifyCode": "Verify code"
+  },
+  "analyser": {
+    "analyser": "Product Analyzer",
+    "downloadExtension": "Download the extension and start analyzing Amazon products",
+    "onePass": "First step:",
+    "twoPass": "Second step:",
+    "thirdPass": "Third step:",
+    "pressButton": "Click the button below and download the extension to your browser.",
+    "downloadExtensionButton": "Download extension",
+    "loginExtension": "Log in to the extension using your email and password.",
+    "enterAmazonStart": "Go to Amazon and start analyzing products"
+  },
+  "renewal": {
+    "expiredAss": "Subscription expired",
+    "RenewalNow": "Renew your subscription to continue browsing!",
+    "renewalPlan": "Renew your plan!"
+  },
+  "resetPassword": {
+    "resetPassword": "Reset your password",
+    "writeNewPassword": "Enter your new password",
+    "confirmPassword": "Confirm your new password",
+    "resetMyPassword": "Reset my password",
+    "NotAccount": "Don't have an account?",
+    "registerNow": "Sign up now",
+    "completeFields": "Fill in all the fields",
+    "minPassword": "Password must be at least 8 characters",
+    "passwordNotEquals": "Passwords do not match"
+  },
+  "thankYou": {
+    "congratulationsAss": "Congratulations! Your subscription has been completed!",
+    "message": "Now you can use our tool to analyze profitable products on Amazon with just a few clicks. You will be redirected to our platform in",
+    "seconds": "seconds",
+    "notEvent": ", if this doesn't happen",
+    "pressHere": "click here",
+    "enterNow": "to enter now."
+  }
+}

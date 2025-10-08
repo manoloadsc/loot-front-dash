@@ -1,0 +1,169 @@
+{
+    "home": {
+        "welcomeMzAccelerator": "Seja bem vindo ao Loot",
+        "phraseWelcome": "É com enorme prazer que temos você aqui, com a Loot você terá uma ferramenta completa para analisar produtos da Amazon e entender quais são os melhores produtos para se vender.",
+        "needSuport": "Precisa de suporte?",
+        "nextPass" :"O próximo passo para construir um negócio sólido na Amazon e faturar mais todos os meses",
+        "pressButton": "Toque no botão abaixo e faça sua aplicação. Caso seja aprovado, um dos nossos consultores entrará em contato.",
+        "buildAplication": "Fazer aplicação",
+        "init": "Início"
+        },
+    "login": {
+        "errors": {
+            "emailOrPassword": "Email ou senha incorretos",
+            "userNotSignup": "Usuário não cadastrado!"
+        },
+        "signin": "Faça seu login",
+        "enterYourCredentials": "Insira suas credenciais para continuar",
+        "enterYourEmail": "Digite seu email",
+        "email": "Email",
+        "enterYourPassword": "Digite sua senha",
+        "password": "Senha",
+        "enterNow": "Entrar agora",
+        "forgotPassword": "Esqueci minha senha",
+        "NotAccount": "Não tem uma conta?",
+        "createAccountNow": "Criar uma conta agora"
+    },
+    "signup": {
+        "errors": {
+            "errorSignup": "Erro ao cadastrar!",
+            "emailAlready": "Email ja cadastrado",
+            "fullName": "Necessario seu nome completo para o cadastro!"
+        },
+        "enterYourCredentials": "Insira suas credenciais para criar sua conta",
+        "registerNow": "Faça seu cadastro",
+        "name": "Nome",
+        "enterYourName": "Digite seu nome",
+        "enterYourEmail": "Digite seu email",
+        "enterYourPassword": "Digite sua senha",
+        "enterYourPhone": "Digite seu telefone",
+        "register": "Registrar Agora",
+        "agreeTerms": "Ao criar a conta você concorda com os",
+        "termsPrivacy": "Termos de uso e Privacidade",
+        "haveAccount": "Já tem uma conta?",
+        "loginNow": "Fazer login agora"
+    },
+    "myProfile": {
+        "myProfile": "Meu Perfil",
+        "updateProfileAndInformation": "Troque e atualize as informações do seu perfil!",
+        "photoProfile": "Foto de Perfil",
+        "maxMbPhoto": "JPEG e PNG com tamanho menor que 15MB",
+        "updatePhoto": "Alterar foto",
+        "delete": "Deletar",
+        "fullName": "Nome completo",
+        "updateNameCase": "Altere seu nome caso você precise",
+        "lastName": "Sobrenome",
+        "updateName": "Alterar nome",
+        "notAlterEmail": "O e-mail não pode ser alterado, fale com o suporte caso precise",
+        "updatePasswordCase": "Altere sua senha caso precise",
+        "currentPassword": "Senha atual",
+        "newPassword": "Nova senha",
+        "confirmNewPassword": "Confirme sua nova senha",
+        "updatePassword": "Alterar senha"
+    },
+    "plansProfile" : {
+        "availablePlans" : "Planos Disponíveis",
+        "plansWeOffer": "Esses são os planos que oferecemos! Escolha o melhor para você.",
+        "loadingPlans": "Carregando informações do usuário e plano..."
+    },
+    "plansUpdate" : {
+        "planMensal": "Plano Mensal",
+        "saveMonth": "Economize R$100 por mês",
+        "month" : "MÊS",
+        "productAmazonBr": "Extensão para análise de produtos na Amazon BR",
+        "ai-assistant": "Assistente IA (Mini Jeff Bezos)",
+        "viewDataAll": "Visualização de dados de todos os produtos da Amazon",
+        "monthlySales": "Estimativa de vendas mensais e ranqueamento",
+        "viewHistoric": "Visualização do histórico de preço e ofertas dos produtos",
+        "fifteenAlerts": "Crie 15 alertas de produtos por mês",
+        "calculatorComplete": "Calculadora de precificação completa",
+        "quarterlyPlan": "Plano Trimestral",
+        "saveMonth2": "Economize R$486 por semestre",
+        "months": "MESES",
+        "twentyAlerts": "Crie 20 alertas de produtos por mês",
+        "groupNetworking": "Grupo de networking",
+        "miniCourse": "Minicurso de Vendas na Amazon",
+        "anualPlan": "Plano Anual",
+        "saveMonth3": "Economize R$890 por ano",
+        "twentyFiveAlerts": "Crie 25 alertas de produtos por mês",
+        "callSpecialist": "Call individual com especialista",
+        "recomended": "Recomendado",
+        "currentPlan": "Plano Atual",
+        "purchasedNow": "Adquirir agora",
+        "exclusiveOffer": "Oferta exclusiva de lançamento",
+        "purchasedBenef": "Já tem esses benefícios!",
+        "oldPrice": "R$297,00",
+        "price": "R$197",
+        "oldPrice2": "R$1.497,00",
+        "price2": "R$187",
+        "oldPrice3": "R$2.997,00",
+        "price3": "R$179"
+    },
+    "layoutProvide": {
+        "myPlans": "Meus Planos",
+        "logout": "Sair",
+        "alerts": "Alerta",
+        "noFoundNotification": "Nenhuma notificação encontrada...",
+        "moreInfo": "Carregando mais informações..."
+    },
+    "sideBar" : {
+        "productAnalist" : "Analisador de produtos",
+        "productMine": "Minerador de produtos",
+        "shortly": "Em breve",
+        "favoriteProduct": "Produtos Favoritos",
+        "help": "Ajuda"
+    },
+    "help": {
+        "needHelp": "Caso precise de ajuda, não hesite em entrar em contato com nosso time",
+        "talkingWhats": "Converse no Whatsapp",
+        "pressButton": "Toque no botão abaixo e entre em contato pelo Whatsapp, nossa equipe estará pronta para te ajudar",
+        "talkingNow": "Conversar Agora",
+        "sendEmail": "Envie um E-mail",
+        "pressButtonEmail": "Toque no botão abaixo e entre em contato por e-mail, nossa equipe estará pronta para te ajudar",
+        "sendNow": "Enviar Agora"
+    },
+    "forgoPassword" : {
+        "forgoPassword": "Esqueceu a senha?",
+        "forgotMessage": "Você receberá um e-mail com instruções para redefinir a senha",
+        "willReceive" : "Você receberá um e-mail com instruções para redefinir a senha",
+        "resetPassword": "Resetar senha",
+        "verificationCode": "Digite o código de verificação que enviamos para o seu e-mail",
+        "codeVerification": "Código de verificação",
+        "verifyCode": "Verificar código"        
+    },
+    "analyser" : {
+        "analyser" : "Analisador de Produtos",
+        "downloadExtension": "Baixe a extensão e começe a analisar os produtos da Amazon",
+        "onePass": "Primeiro passo:",
+        "twoPass": "Segundo passo:",
+        "thrirdPass": "Terceiro passo:",
+        "pressButton": "Toque no botão abaixo e baixe a extensão no seu navegador.",
+        "downloadExtensionButton": "Baixar extensão",
+        "loginExtension": "Faça o login na extensão usando seu e-mail e senha.",
+        "enterAmazonStart": "Entre na Amazon e começe a analisar os produtos"
+    },
+    "renewal" : {
+        "expiredAss": "Assinatura expirada",
+        "RenewalNow" : "Renove sua assinatura para continuar navegando!",
+        "renewalPlan": "Renove seu plano!"
+    },
+    "resetPassword" : {
+        "resetPassword": "Redefina sua senha",
+        "writeNewPassword": "Escreva sua nova senha",
+        "confirmPassword": "Confirme sua nova senha",
+        "resetMyPassword": "Redefinir minha senha",
+        "NotAccount": "Não tem uma conta?",
+        "registerNow":"Se registrar agora",
+        "completeFields": "Preencha todos os campos",
+        "minPassword": "Senha deve ter no mínimo 8 caracteres",
+        "passwordNotEquals": "Senhas não são iguais"
+    },
+    "thankYou": {
+        "congratulationsAss" : "Parabéns! Sua assinatura foi concluída!",
+        "message": "Agora você vai poder usar a nossa ferramenta e analisar produtos lucrativos na Amazon com poucos cliques. Você será redirecionado para dentro da nossa plataforma em",
+        "seconds": "segundos",
+        "notEvent": ", se isso não acontecer",
+        "pressHere": "clique aqui",
+        "enterNow":"para entrar agora."
+    }
+} 
