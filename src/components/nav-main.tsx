@@ -1,6 +1,6 @@
 "use client"
 
-import { BotMessageSquare, ChevronRight, type LucideIcon } from "lucide-react"
+import { ChevronRight, type LucideIcon } from "lucide-react"
 
 import {
   Collapsible,
@@ -19,8 +19,6 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar"
 import Logo from "./Logo"
-import { Dialog, DialogContent, DialogTrigger } from "./ui/dialog"
-import ChatBot from "./chatBot/ChatBot"
 
 export function NavMain({
   items,

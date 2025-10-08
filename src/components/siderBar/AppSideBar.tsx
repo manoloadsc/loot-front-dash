@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Star, Box, Truck, Home, Search } from "lucide-react";
+import { Box, Home } from "lucide-react";
 
 import { NavMain } from "@/components/nav-main";
 import { NavUser } from "@/components/nav-user";
