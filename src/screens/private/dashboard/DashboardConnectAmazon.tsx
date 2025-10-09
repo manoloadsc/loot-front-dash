@@ -26,7 +26,10 @@ export default function DashboardConnectAmazon() {
   const connectAmazon = async () => {
     const response = await connect(token);
     if (response.url) {
-      window.location.href = response.url;
+      const url = new URL(response.url)
+      url.searchParams.set("redirect_uri", "https://dash.loot.cx/dashboard-connect")
+
+      window.location.href = url.toString()
     }
   };
 
